@@ -58,5 +58,14 @@ const publicaciones2 = [
     date: "2026-10-28",
     short: "Que son las ecuaciones de primer grado y como se resuelven?"
   },
-
+  
+];
+const publicaciones3 = [
+  {
+    ID: "Matrices",
+    title: "Suma y resta de matrices",
+    archive: "unidad3/sumadeMatrices.js",
+    date: "2026-11-17",
+    short: "Como sumamos y restamos matrices?"
+  },
 ];

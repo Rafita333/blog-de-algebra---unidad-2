@@ -78,5 +78,25 @@
             contenedor2.innerHTML = "<p>Entrada no encontrada.</p>";
         }
     </script>
+    <script>
+        const params3 = new URLSearchParams(window.location.search);
+        const postId3 = params3.get('ID');
+        const postInfo3 = publicaciones3.find(p => p.ID === postId3);
+        const contenedor3 = document.getElementById('contenido-entrada');
+
+        if (postInfo3) {
+            document.getElementById('titulo-pagina').textContent = postInfo3.title + " - Blog Matemático";
+            document.getElementById('titulo-entrada').textContent = postInfo3.title;
+            document.getElementById('fecha-entrada').textContent = "Publicado el: " + postInfo3.date;
+
+            const script = document.createElement('script');
+            script.src = postInfo3.archive;
+            script.onload = () => { contenedor3.innerHTML = contenidoEntrada3; };
+            script.onerror = () => { contenedor3.innerHTML = "<p>Error al cargar el contenido de la entrada.</p>"; };
+            document.body.appendChild(script);
+        } else {
+            contenedor3.innerHTML = "<p>Entrada no encontrada.</p>";
+        }
+    </script>
 </body>
 </html>

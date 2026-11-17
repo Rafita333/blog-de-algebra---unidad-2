@@ -26,12 +26,26 @@ function unidad2(){
         document.getElementById("uni2").style.display = "none";
     }
 }
+function unidad3(){
+    if (document.getElementById("uni3").style.display == "none") {
+        document.getElementById("uni3").style.display = "block";
+    } else {
+        document.getElementById("uni3").style.display = "none";
+    }
+}
 
 function mostrartema(){
      if (document.getElementsByClassName("tema_unidad2")[0].style.display == "none") {
         document.getElementsByClassName("tema_unidad2")[0].style.display = "block";
     } else {
         document.getElementsByClassName("tema_unidad2")[0].style.display = "none";
+    }
+}
+function mostrartema3(){
+     if (document.getElementsByClassName("tema_unidad2")[2].style.display == "none") {
+        document.getElementsByClassName("tema_unidad2")[2].style.display = "block";
+    } else {
+        document.getElementsByClassName("tema_unidad2")[2].style.display = "none";
     }
 }
 function mostrartema2(){
@@ -75,7 +89,21 @@ function mostrartema2(){
             contenedorLista2.innerHTML = '<li>No hay entradas publicadas aún.</li>';
         }
 
-        
+    const contenedorLista3 = document.getElementById('lista-entra');
+
+        if (typeof publicaciones3 !== 'undefined' && publicaciones3.length > 0) {
+            publicaciones3.forEach(post => {
+                const li = document.createElement('li');
+                li.innerHTML = `
+                    <a href="entrada.html?ID=${post.ID}">${post.title}</a>
+                    <span class="fecha-post">${post.date}</span>
+                    <p class="resumen-post">${post.short}</p>
+                `;
+                contenedorLista3.appendChild(li);
+            });
+        } else {
+            contenedorLista3.innerHTML = '<li>No hay entradas publicadas aún.</li>';
+        }
 
 
         // Funciones de interacción rápida
