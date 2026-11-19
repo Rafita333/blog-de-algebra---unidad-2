@@ -87,6 +87,9 @@ li{
 #uni2 li{
     list-style: none;
 }
+#uni3 li{
+    list-style: none;
+}
 #uni2 li:hover{
     background: #95b05b;
 }
@@ -136,6 +139,10 @@ body {
             list-style-type: none;
             padding: 0;
         }
+        #lista-entra {
+            list-style-type: none;
+            padding: 0;
+        }
 
         #lista-entradas li {
             background-color: #fafafa;
@@ -145,6 +152,7 @@ body {
             margin-bottom: 12px;
             transition: transform 0.2s, box-shadow 0.2s;
         }
+        
         #lista-entrada li {
             background-color: #fafafa;
             border: 1px solid #ddd;
@@ -162,8 +170,18 @@ body {
             transform: translateY(-2px);
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
+        #lista-entra li:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
 
         #lista-entradas a {
+            color: #1a5276;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        #lista-entra a {
             color: #1a5276;
             text-decoration: none;
             font-size: 18px;
@@ -177,6 +195,10 @@ body {
         }
 
         #lista-entradas a:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+        #lista-entra a:hover {
             color: #2980b9;
             text-decoration: underline;
         }

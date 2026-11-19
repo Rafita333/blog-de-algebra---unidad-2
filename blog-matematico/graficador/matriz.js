@@ -108,17 +108,31 @@ function restar(A, B) {
  */
 function escalar(k, A) {
   // TODO Workshop 1
-  pendiente('escalar', 'Workshop 1');
+ // pendiente('escalar', 'Workshop 1'):;
+ //Obtener filas y columnas de A
+ const [filas, columnas] = orden(A);
+ const Resultado = crearMatriz(filas, columnas);
+ for (let i = 0; i < filas; i++) {
+   for (let j = 0; j < columnas; j++) {
+     Resultado[i][j] = k * A[i][j];
+   }
+ }
+ return Resultado;
 }
-
-/**
- * Transpuesta: los renglones se vuelven columnas.
- * Si A es m × n, el resultado es n × m  →  R[j][i] = A[i][j]
+/*
  *
  * Ojo: el resultado NO tiene el mismo tamaño que A (salvo si es cuadrada).
  */
 function transpuesta(A) {
   // TODO Workshop 1
+  const [filas, columnas] = orden(A);
+  const Resultado = crearMatriz(columnas , filas);
+  for (let i = 0; i < filas; i++) {
+    for (let j = 0; j < columnas; j++) {
+      Resultado[j][i] = A[i][j];
+    }
+  }
+  return Resultado;
   pendiente('transpuesta', 'Workshop 1');
 }
 
@@ -131,7 +145,16 @@ function transpuesta(A) {
 /** Determinante de una matriz 2 × 2:  ad − bc */
 function det2(T) {
   // TODO Workshop 2
-  pendiente('det2', 'Workshop 2');
+  const[filas, columnas] = orden(T);
+  var determinante = 0;
+  const a = T[0][0];
+  const b = T[0][1];
+  const c = T[1][0];
+  const d = T[1][1];
+  //Algoritmo para determinatne de 2x2
+  determinante = (a * d) - (b * c);
+  return determinante;
+  //pendiente('det2', 'Workshop 2');
 }
 
 /**
@@ -140,9 +163,20 @@ function det2(T) {
  */
 function transformar(x, y, T) {
   // TODO Workshop 2
-  pendiente('transformar', 'Workshop 2');
+  //pendiente('transformar', 'Workshop 2');
 }
-
+function determinante(A) {
+  // TODO Workshop 2
+  //pendiente('determinante', 'Workshop 2');
+  const [filas, columnas] = orden(A);
+  var determinante = 0;
+  if (filas == 2) {
+    determinante = det2(A);
+    return determinante;
+  } else {
+    pendiente('determinante', 'Workshop 2');
+  }
+}
 
 // =============================================================
 //  WORKSHOP 3 — Sistemas de ecuaciones I         Actividad #33

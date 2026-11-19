@@ -68,4 +68,11 @@ const publicaciones3 = [
     date: "2026-11-17",
     short: "Como sumamos y restamos matrices?"
   },
+  {
+    ID: "Cofactores",
+    title: "Cofactores y determinantes",
+    archive: "unidad3/cofactores.js",
+    date: "2026-11-17",
+    short: "Como se calculan los cofactores y determinantes?"
+  },
 ];
