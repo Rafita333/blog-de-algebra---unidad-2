@@ -75,4 +75,11 @@ const publicaciones3 = [
     date: "2026-11-17",
     short: "Como se calculan los cofactores y determinantes?"
   },
+  {
+    ID: "Metodos",
+    title: "Metodos de solucion",
+    archive: "unidad3/Metodos.js",
+    date: "2026-11-17",
+    short: "Como se calculan los cofactores y determinantes?"
+  },
 ];
